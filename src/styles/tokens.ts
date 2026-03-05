@@ -1,0 +1,58 @@
+export const tokens = {
+  colors: {
+    background: "#f6f6f4",
+    foreground: "#1f1f1d",
+    surface: "#ffffff",
+    surfaceInverse: "#1f1f1d",
+    muted: "#8a8a84",
+    border: "#d8d7d3",
+    accent: "#2c2524",
+    accentSoft: "#ece8e2",
+    success: "#147a4a",
+    warning: "#9f6b00",
+    danger: "#b42318",
+    focus: "#005fcc",
+  },
+  spacing: {
+    xs: "0.5rem",
+    sm: "0.75rem",
+    md: "1rem",
+    lg: "1.5rem",
+    xl: "2rem",
+    "2xl": "3rem",
+    "3xl": "4rem",
+    "4xl": "6rem",
+    "5xl": "8rem",
+  },
+  radius: {
+    sm: "0.25rem",
+    md: "0.5rem",
+    lg: "0.75rem",
+    pill: "999px",
+  },
+  typography: {
+    display: "clamp(2.25rem, 7vw, 6.5rem)",
+    h1: "clamp(2rem, 5vw, 4.5rem)",
+    h2: "clamp(1.75rem, 3.75vw, 3.25rem)",
+    h3: "clamp(1.25rem, 2.5vw, 2rem)",
+    body: "1rem",
+    small: "0.875rem",
+    lineHeightDisplay: "0.9",
+    lineHeightTight: "1.1",
+    lineHeightBody: "1.6",
+    trackingDisplay: "0.02em",
+  },
+  shadow: {
+    sm: "0 4px 12px rgba(0, 0, 0, 0.08)",
+    md: "0 10px 28px rgba(0, 0, 0, 0.12)",
+    lg: "0 22px 48px rgba(0, 0, 0, 0.18)",
+  },
+  breakpoints: {
+    xs: 479,
+    sm: 767,
+    md: 991,
+    lg: 1280,
+  },
+} as const;
+
+export type Tokens = typeof tokens;
